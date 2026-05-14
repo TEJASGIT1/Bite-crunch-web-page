@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Golden Crunch - Modern responsive waffle website with products, gallery, reviews, cart, search and contact form."
+    />
+
+    <title>Bite Crunch(“One Bite. Pure Joy”)</title>
+
+    <!-- BOXICONS -->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+
+    <!-- GOOGLE FONT -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/Bite Crunch/BiteCrunch.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+
+    <header>
+      <a href="#" class="logo"> <img src="/Bite Crunch/img/logo bite.png" alt="" class="logo"> </a>
+
+      <ul class="navbar">
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#products">Products</a></li>
+
+        <li><a href="#gallery">Gallery</a></li>
+
+        <li><a href="#reviews">Reviews</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="header-icons">
+        <i class="bx bx-search" id="searchIcon"></i>
+
+        <i class="bx bx-user"></i>
+
+        <div>
+          <i class="bx bx-cart"></i>
+
+          <span class="cart-count" id="cartCount"> 0 </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- SEARCH BOX -->
+
+    <div class="search-box" id="searchBox">
+      <input type="text" placeholder="Search waffles..." />
+    </div>
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>
+          Fresh Waffles <br />
+          Fresh Happiness <br>
+        </h1>
+        <h2 class="tag-line">“One Bite. Pure Joy”</h2>
+
+        <p>
+          Premium waffles with chocolate, berries, cream, and irresistible
+          toppings.
+        </p>
+
+        <a href="#products" class="btn"> Order Now </a>
+      </div>
+
+      <div class="hero-image">
+        <img src="/Bite Crunch/img/woffle.avif" alt="">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+      <div class="heading">
+        <h2>About Us</h2>
+
+        <p>Handmade desserts crafted with love</p>
+      </div>
+
+      <div class="about">
+        <div class="about-image">
+          <img src="/Bite Crunch/img/about woffle.jpg" alt="" height="500">
+        </div>
+
+        <div class="about-text">
+          <h3>Why Choose Bite Crunch</h3>
+
+          <p>
+            We serve fresh waffles made with premium ingredients and beautiful
+            presentation.
+          </p>
+
+          <p>
+            Our desserts bring happiness to every customer with quality,
+            creativity and taste.
+          </p>
+
+          <a href="https://en.wikipedia.org/wiki/Waffle" class="btn">
+            Learn More
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+
+    <section id="products">
+      <div class="heading">
+        <h2>Popular Products</h2>
+
+        <p>Fresh desserts loved by everyone</p>
+      </div>
+
+      <div class="products-container">
+        <!-- PRODUCT -->
+
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=80"
+            alt=""
+          />
+
+          <div class="product-content">
+            <h3>Chocolate Waffle</h3>
+
+            <p>Rich chocolate waffle with creamy toppings.</p>
+
+            <div class="price">
+              <span>₹249</span>
+
+              <button class="btn addCart">Add Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT -->
+
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80"
+            alt=""
+          />
+
+          <div class="product-content">
+            <h3>Berry Crunch</h3>
+
+            <p>Crispy waffles with berries and cream.</p>
+
+            <div class="price">
+              <span>₹299</span>
+
+              <button class="btn addCart">Add Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT -->
+
+        <div class="product-card">
+          <img src="/Bite Crunch/img/panncake.png" alt="" />
+
+          <div class="product-content">
+            <h3>Pan cake</h3>
+
+            <p>Crispy waffles with berries and cream.</p>
+
+            <div class="price">
+              <span>₹225</span>
+
+              <button class="btn addCart">Add Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PRODUCT -->
+
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80"
+            alt=""
+          />
+
+          <div class="product-content">
+            <h3>Dessert Bowl</h3>
+
+            <p>Ice cream dessert bowl with waffles.</p>
+
+            <div class="price">
+              <span>₹399</span>
+
+              <button class="btn addCart">Add Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+
+    <section id="gallery">
+      <div class="heading">
+        <h2>Gallery</h2>
+
+        <p>Sweet moments from Golden Crunch</p>
+      </div>
+
+      <div class="gallery-container">
+        <img
+          src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=900&q=80"
+          alt=""
+        />
+
+       <img src="https://craveablescafe.com/wp-content/uploads/2025/10/Waffle-Ice-Cream.jpg" alt="">
+        <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto/FOOD_CATALOG/IMAGES/CMS/2025/9/2/e1eaea80-9f98-49e8-8134-8e5687f7bc08_200c103a-5cc7-4a70-9882-f1e1b8601692.jpg" alt="">
+
+        <img
+          src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+          alt=""
+        />
+
+        <img src="/Bite Crunch/img/panncake.png" alt="" />
+        <img src="/Bite Crunch/img/woffle candy.png" alt="" />
+        <img src="/Bite Crunch/img/ice-brouny.png" alt="" />
+        <img
+          src="https://thumbs.dreamstime.com/b/black-coffee-green-leaves-caffee-beans-background-vintage-style-toned-picture-79668904.jpg"
+          alt=""
+        />
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+
+    <section id="reviews">
+      <div class="heading">
+        <h2>Customer Reviews</h2>
+
+        <p>Share your experience</p>
+      </div>
+
+      <!-- REVIEW FORM -->
+
+      <div class="review-form">
+        <input type="text" id="reviewName" placeholder="Your Name" />
+
+        <textarea
+          rows="5"
+          id="reviewMessage"
+          placeholder="Write Review"
+        ></textarea>
+
+        <button class="btn" onclick="addReview()">Submit Review</button>
+      </div>
+
+      <!-- REVIEW DISPLAY -->
+
+      <div class="review-container" id="reviewContainer">
+        <div class="review-card">
+          <div class="stars">
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star"></i>
+            <i class="bx bxs-star-half"></i>
+          </div>
+
+          <p>Amazing waffles and beautiful presentation.</p>
+
+          <h4>Tejas Sogale</h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+      <div class="heading">
+        <h2>Contact Us</h2>
+
+        <p>We would love to hear from you</p>
+      </div>
+
+      <div class="contact-container">
+        <!-- INFO -->
+
+        <div class="contact-info">
+          <h3>Get In Touch</h3>
+
+          <p>
+            <strong>Address:</strong><br />
+            Mumbai, India
+          </p>
+
+          <p>
+            <strong>Phone:</strong><br />
+            +91 9876543210
+          </p>
+
+          <p>
+            <strong>Email:</strong><br />
+            info@bitecrunch.com
+          </p>
+        </div>
+
+        <!-- FORM -->
+
+        <div class="contact-form">
+          <h3>Send Message</h3>
+
+          <form id="contactForm">
+            <input
+              type="text"
+              id="contactName"
+              placeholder="Your Name"
+              required
+            />
+
+            <input
+              type="email"
+              id="contactEmail"
+              placeholder="Your Email"
+              required
+            />
+
+            <textarea
+              rows="5"
+              id="contactMessage"
+              placeholder="Write Message"
+              required
+            ></textarea>
+
+            <button class="btn">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>Bite Crunch</h3>
+
+          <p>Fresh waffles, desserts and happiness every day.</p>
+
+          <div class="social">
+            <i class="bx bxl-facebook"></i>
+
+            <i class="bx bxl-instagram"></i>
+
+            <i class="bx bxl-twitter"></i>
+
+            <i class="bx bxl-youtube"></i>
+          </div>
+        </div>
+
+        <div class="footer-box">
+          <h3>Quick Links</h3>
+
+          <a href="#home">Home</a>
+
+          <a href="#about">About</a>
+
+          <a href="#products">Products</a>
+
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-box">
+          <h3>Services</h3>
+
+          <a href="#">Online Order</a>
+
+          <a href="#">Fast Delivery</a>
+
+          <a href="#">Premium Desserts</a>
+
+          <a href="#">Fresh Coffee</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>© 2026 Bite Crunch Waffles | All Rights Reserved</p>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="/Bite Crunch/BiteCrunch.js"></script>
+  </body>
+</html>
